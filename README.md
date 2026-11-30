@@ -6,7 +6,7 @@ Dolmi listens to whatever plays through your speakers (Teams, Zoom, Meet, Slack,
 
 > **On a Mac?** [Download the `.dmg`](https://github.com/Zehnix/dolmi/releases/latest): the same app for macOS 14.2+ (Apple Silicon). Details in [Mac/](Mac/README.md).
 
-> Windows 10 (2004+) / 11. Open source (AGPL-3.0) with a [commercial licence](COMMERCIAL-LICENSE.md) for closed-source use. [Download the installer](https://github.com/Zehnix/dolmi/releases) — no admin rights needed.
+> **Windows 10 (2004+) / 11:** [**Get Dolmi from the Microsoft Store**](https://apps.microsoft.com/detail/9NZJZ7Z3CGKQ) (signed by Microsoft, automatic updates), or [download the installer](https://github.com/Zehnix/dolmi/releases) — no admin rights needed. Open source (AGPL-3.0) with a [commercial licence](COMMERCIAL-LICENSE.md) for closed-source use.
 
 ![Dolmi live view: German on the left, English on the right](assets/screenshots/live.png)
 
@@ -58,6 +58,10 @@ Dolmi listens to whatever plays through your speakers (Teams, Zoom, Meet, Slack,
 ---
 
 ## Install
+
+**Easiest:** install [Dolmi from the Microsoft Store](https://apps.microsoft.com/detail/9NZJZ7Z3CGKQ). The Store version is signed by Microsoft, so there are no SmartScreen warnings, and it updates itself.
+
+**Or use the installer:**
 
 1. Download **`Dolmi-Setup-x.y.z.exe`** from [Releases](https://github.com/Zehnix/dolmi/releases).
 2. Run it. No admin rights are needed: it installs for your user, and offers "all users" if you prefer.
